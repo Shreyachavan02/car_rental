@@ -2,9 +2,7 @@ import React from 'react'
 
 const MyBookings = () => {
   return (
-    <div>
-      
-    </div>
+    <h1>my booking page</h1>
   )
 }
 

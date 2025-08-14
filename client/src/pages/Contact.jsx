@@ -2,9 +2,7 @@ import React from 'react'
 
 const Car = () => {
   return (
-    <div>
-      
-    </div>
+    <h1>Contact Page</h1>
   )
 }
 
